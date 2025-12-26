@@ -146,7 +146,7 @@ export default function Testimonials() {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3 }}
               >
-                "{testimonials[current].text}"
+                &quot;{testimonials[current].text}&quot;
               </motion.p>
 
               {/* Author info */}
